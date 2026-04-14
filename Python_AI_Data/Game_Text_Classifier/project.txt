@@ -1,0 +1,7 @@
+request steam 
+webdriver 
+pandas steam.csv
+sklearn read.csv
+use test.csv into read
+show%
+user test
